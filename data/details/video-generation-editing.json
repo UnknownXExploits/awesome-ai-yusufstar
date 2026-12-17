@@ -731,5 +731,45 @@
       "docs": "https://captions.ai/help"
     },
     "checked": "2026-12-10"
+  },
+  "https://magichour.ai": {
+    "summary": "Magic Hour is a web studio for generating and editing video, images and audio, made by Magic Hour AI, Inc., a Y Combinator-backed company. Its video tools cover text-to-video, image-to-video, video-to-video, lip sync, talking photos, face swap, subtitles and an AI video editor. Image tools include a generator, an editor, an upscaler and a background remover, and audio tools include voice generation and voice cloning. It runs third-party models such as Kling, Veo and Seedance alongside its own tools. The same features are available through a REST API with SDKs for Python, Node.js, Go and Rust, plus a hosted MCP endpoint.",
+    "pricing": "Free account with signup credits and limited daily claims. Creator from $12 a month billed yearly, Pro from $25 and Business from $66, or one-time credit packs from $10. Paid plans add commercial use, watermark-free exports and API access.",
+    "requirements": "A web browser and a Magic Hour account; an API key for developer access.",
+    "maker": "Magic Hour AI, Inc.",
+    "highlights": [
+      "Text-to-video, image-to-video and video-to-video",
+      "Lip sync, talking photo and face swap tools",
+      "Image generation, editing, upscaling and background removal",
+      "Voice generation and voice cloning",
+      "REST API with Python, Node.js, Go and Rust SDKs"
+    ],
+    "useCases": [
+      "Producing short social or ad clips from a prompt or a still image",
+      "Lip-syncing or translating existing footage",
+      "Adding video and image generation to an app through the API",
+      "Upscaling or cleaning up images and video"
+    ],
+    "gettingStarted": [
+      "Open the site and create a free account to receive signup credits.",
+      "Pick a tool such as text-to-video or lip sync and upload any source media.",
+      "Write a prompt, choose a model and settings, and generate.",
+      "For developer use, create an API key and follow the quick start in the docs."
+    ],
+    "worksWith": [
+      "Python",
+      "Node.js",
+      "MCP clients"
+    ],
+    "limitations": [
+      "Generation draws from a shared credit balance, and costs vary by model and settings.",
+      "Watermark-free exports and commercial use need a paid plan."
+    ],
+    "links": {
+      "website": "https://magichour.ai",
+      "docs": "https://docs.magichour.ai/introduction",
+      "pricing": "https://magichour.ai/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
