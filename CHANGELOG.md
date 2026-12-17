@@ -4,12 +4,13 @@ New tools, removals and fixes, newest first. Watch the repo (Custom → Releases
 
 ## 2026-12-17
 
-- 13 new entries: official hosted MCP servers from Airtable, CircleCI, Clerk, Amplitude and others, plus official skill collections from Clerk, Pulumi, Auth0 and Elastic, each checked against its own docs.
+- 14 new entries: official hosted MCP servers from Airtable, CircleCI, Clerk, Amplitude and others, plus official skill collections from Clerk, Pulumi, Auth0 and Elastic, each checked against its own docs.
 - MCP Servers, Productivity & Knowledge: Airtable MCP Server, Basecamp MCP, Evernote MCP.
 - MCP Servers, Developer Tools & Git: CircleCI MCP Server, Clerk MCP Server.
 - MCP Servers, Design & Creative: AssemblyAI MCP Server, Cartesia MCP Server.
 - MCP Servers, Databases & Data: Amplitude MCP Server. Cloud & Infrastructure: Kong Konnect MCP Server.
 - Agent Skills, Official Collections: Clerk Skills, Pulumi Agent Skills, Auth0 Agent Skills, Elastic Agent Skills.
+- Video Generation Services: Magic Hour (#22), from a suggestion.
 
 ## 2026-12-16
 

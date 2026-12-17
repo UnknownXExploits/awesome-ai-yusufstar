@@ -3,9 +3,9 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-587 entries in 15 categories, 571 with a copy-paste setup command.
+588 entries in 15 categories, 571 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-587-6366f1?style=flat-square)](#-contents)
+[![Entries](https://img.shields.io/badge/entries-588-6366f1?style=flat-square)](#-contents)
 [![Setup commands](https://img.shields.io/badge/setup%20commands-571-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
@@ -117,7 +117,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
 | 🛠️ | [LLM Developer Tools](#llm-developer-tools) | 20 |
 | 🎨 | [Image Generation & Editing](#image-generation--editing) | 35 |
-| 🎬 | [Video Generation & Editing](#video-generation--editing) | 17 |
+| 🎬 | [Video Generation & Editing](#video-generation--editing) | 18 |
 | 🎧 | [Audio, Music & Voice](#audio-music--voice) | 30 |
 | 🧊 | [3D & Animation](#3d--animation) | 35 |
 | 🎮 | [Game Development](#game-development) | 81 |
