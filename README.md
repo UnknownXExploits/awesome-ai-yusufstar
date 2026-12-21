@@ -446,6 +446,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Microsoft Learn MCP Server](https://github.com/MicrosoftDocs/mcp) - Microsoft's hosted server for searching and reading official Microsoft and Azure documentation and code samples, with no sign-in or API key. `Free`
   - Claude Code: `/plugin install microsoft-docs@claude-plugins-official`
   - Codex: `codex mcp add "microsoft-learn" --url "https://learn.microsoft.com/api/mcp"`
+- [Resend MCP Server](https://github.com/resend/resend-mcp) - Resend's official hosted and local server for sending and receiving email and managing contacts, broadcasts and domains from an agent. `Freemium`
+  - Claude Code: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
+  - Codex: `codex mcp add resend --url https://mcp.resend.com/mcp`
 
 ### Databases & Data
 

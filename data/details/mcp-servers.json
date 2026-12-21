@@ -7351,5 +7351,47 @@
       "docs": "https://learn.microsoft.com/training/support/mcp"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/resend/resend-mcp": {
+    "summary": "Resend's MCP server lets an AI agent work with a Resend account. It can send and receive email and manage contacts, broadcasts and domains. Resend hosts a remote version with browser sign-in through OAuth, and publishes the same open-source code as an npm package for running locally over stdio or HTTP. A Resend API key can be used where a browser login is not possible.",
+    "pricing": "The server is open source; Resend has a free plan and paid plans.",
+    "requirements": "A Resend account, and a verified domain to send from your own address.",
+    "maker": "Resend",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with OAuth",
+      "Same code available locally",
+      "Sending and inbound email",
+      "Contacts, broadcasts and domains",
+      "Stdio and HTTP transports"
+    ],
+    "useCases": [
+      "Sending a test email while building a template",
+      "Checking domain setup",
+      "Managing a contact list from chat"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with a command on this page.",
+      "Complete the browser sign-in when the client asks.",
+      "Send a first message to your own address.",
+      "Ask the agent to confirm recipients before it sends broadcasts."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Claude Desktop",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Actions are live, so an agent can send real email from the account.",
+      "The free plan has a daily sending limit."
+    ],
+    "links": {
+      "website": "https://resend.com",
+      "github": "https://github.com/resend/resend-mcp",
+      "pricing": "https://resend.com/pricing"
+    },
+    "checked": "2026-12-21"
   }
 }
