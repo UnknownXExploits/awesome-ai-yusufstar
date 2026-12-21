@@ -4,10 +4,11 @@ New tools, removals and fixes, newest first. Watch the repo (Custom → Releases
 
 ## 2026-12-21
 
-- 15 new entries: official MCP servers from Microsoft Learn, Laravel, Sentry, SonarQube, Resend, Neo4j, Argo and WordPress, plus official skill collections from NVIDIA, Shopify, Adobe and others, each checked against its own docs.
+- 16 new entries: official MCP servers from Microsoft Learn, Laravel, Sentry, SonarQube, Resend, Neo4j, Argo and WordPress, plus official skill collections from NVIDIA, Shopify, Adobe and others, each checked against its own docs.
 - MCP Servers, Developer Tools & Git: Microsoft Learn MCP Server, Laravel Boost, MobileBuildMCP (formerly XcodeBuildMCP), SonarQube MCP Server, Resend MCP Server, WordPress MCP Adapter.
 - MCP Servers, Databases & Data: Neo4j MCP. Cloud & Infrastructure: Argo CD MCP Server.
 - Agent Skills, Official Collections: NVIDIA Skills, Shopify AI Toolkit, Adobe Skills, WordPress Agent Skills, Qt AI Skills, ElevenLabs Skills, Astronomer Agents.
+- 3D Generation Services: Seele AI (#29), from a suggestion.
 - Checked the README and last commit date of every listed GitHub repository; nothing removed.
 
 ## 2026-12-17
