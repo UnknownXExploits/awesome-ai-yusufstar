@@ -7268,5 +7268,47 @@
       "docs": "https://github.com/getsentry/xcodebuildmcp.com/blob/main/app/docs/_content/installation.mdx"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/SonarSource/sonarqube-mcp-server": {
+    "summary": "The SonarQube MCP Server connects an AI assistant to SonarQube Cloud or a self-managed SonarQube Server. Its tools cover issues, security hotspots, quality gates, measures, coverage, duplications, dependency risks and rules, and it can analyze a code snippet inside the agent's context. It runs as a container image over stdio or HTTP, and Sonar also hosts a version for SonarQube Cloud with OAuth sign-in. Sonar's agent plugins, used by the commands on this page, set up the connection and add slash commands.",
+    "pricing": "Free to use with a SonarQube account; SonarQube Cloud has a free tier and paid plans.",
+    "requirements": "A SonarQube Cloud, Server or Community Build account. The local server needs Docker or another container runtime; the plugin's full setup uses the SonarQube CLI.",
+    "maker": "SonarSource",
+    "license": "SSAL-1.0",
+    "highlights": [
+      "SonarQube Cloud and Server support",
+      "Issue, hotspot and quality gate tools",
+      "Code snippet analysis",
+      "Selective toolsets",
+      "Stdio, HTTP and hosted OAuth options"
+    ],
+    "useCases": [
+      "Checking a project's quality gate before merging",
+      "Fixing open SonarQube findings from an editor",
+      "Reviewing coverage and duplication figures"
+    ],
+    "gettingStarted": [
+      "Install the plugin with a command on this page.",
+      "Run the plugin's guided integration step and sign in to SonarQube.",
+      "Ask the agent for the open issues in a project.",
+      "Use Sonar's configuration generator for clients without a plugin."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Gemini CLI",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Source-available rather than open source, with a non-compete condition.",
+      "Anonymous usage data is collected unless telemetry is disabled."
+    ],
+    "links": {
+      "website": "https://www.sonarsource.com/products/sonarqube/",
+      "github": "https://github.com/SonarSource/sonarqube-mcp-server",
+      "docs": "https://docs.sonarsource.com/sonarqube-mcp-server"
+    },
+    "checked": "2026-12-21"
   }
 }

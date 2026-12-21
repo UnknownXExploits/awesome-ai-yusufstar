@@ -440,6 +440,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
   - Codex: `codex mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
   - npm: `npm install -g mobilebuildmcp@latest`
+- [SonarQube MCP Server](https://github.com/SonarSource/sonarqube-mcp-server) - Sonar's official server for reading SonarQube issues, quality gates, coverage and security hotspots and for analyzing code snippets from an agent. `Freemium`
+  - Claude Code: `claude plugin install sonarqube@claude-plugins-official`
+  - Gemini CLI: `gemini extensions install https://github.com/SonarSource/sonarqube-agent-plugins`
 
 ### Databases & Data
 

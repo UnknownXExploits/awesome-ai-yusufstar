@@ -954,6 +954,20 @@
         }
       ]
     },
+    "https://github.com/SonarSource/sonarqube-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install sonarqube@claude-plugins-official",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Gemini CLI",
+          "command": "gemini extensions install https://github.com/SonarSource/sonarqube-agent-plugins",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
