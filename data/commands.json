@@ -2697,6 +2697,15 @@
         }
       ]
     },
+    "https://github.com/elevenlabs/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add elevenlabs/skills",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

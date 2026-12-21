@@ -4014,5 +4014,45 @@
       "github": "https://github.com/TheQtCompanyRnD/agent-skills"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/elevenlabs/skills": {
+    "summary": "ElevenLabs Skills is the company's official set of skills for building with its audio API. It covers text to speech, speech to text, conversational voice agents, real-time models, sound effects, music, dubbing, voice changing and voice isolation. An onboarding skill adds ElevenLabs to a project from scratch, and a migration skill moves speech code over from another provider. The skills use the current Python and JavaScript SDKs and the ElevenLabs command-line tool.",
+    "pricing": "Free and open source; API use is billed through an ElevenLabs plan, which includes a free tier.",
+    "requirements": "An ElevenLabs API key and an agent that supports Agent Skills.",
+    "maker": "ElevenLabs",
+    "license": "MIT",
+    "highlights": [
+      "Speech, transcription and voice agents",
+      "Music and sound effects",
+      "Dubbing and voice isolation",
+      "Guided onboarding",
+      "Migration from other providers"
+    ],
+    "useCases": [
+      "Adding narration to an app",
+      "Building a voice support agent",
+      "Replacing an existing speech provider"
+    ],
+    "gettingStarted": [
+      "Install the skills with the command on this page.",
+      "Use the onboarding skill to sign in and store an API key in the project's environment file.",
+      "Ask the agent to generate a first clip."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Every generated clip uses plan credits.",
+      "Migration currently covers OpenAI speech and transcription only."
+    ],
+    "links": {
+      "website": "https://elevenlabs.io",
+      "github": "https://github.com/elevenlabs/skills",
+      "docs": "https://elevenlabs.io/docs",
+      "pricing": "https://elevenlabs.io/pricing"
+    },
+    "checked": "2026-12-21"
   }
 }

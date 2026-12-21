@@ -853,6 +853,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add TheQtCompanyRnD/agent-skills`
   - Claude Code: `/plugin marketplace add TheQtCompanyRnD/agent-skills`
   - Gemini CLI: `gemini extensions install https://github.com/TheQtCompanyRnD/agent-skills`
+- [ElevenLabs Skills](https://github.com/elevenlabs/skills) - ElevenLabs' Agent Skills for text to speech, transcription, voice agents, dubbing, music, sound effects and voice changing through its API. `OSS`
+  - npx: `npx skills add elevenlabs/skills`
 
 ### Skill Managers & Directories
 
