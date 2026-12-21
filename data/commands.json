@@ -2641,6 +2641,15 @@
         }
       ]
     },
+    "https://github.com/WordPress/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add WordPress/agent-skills --skill wp-plugin-development",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

@@ -3854,5 +3854,44 @@
       "docs": "https://docs.nvidia.com/skills"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/WordPress/agent-skills": {
+    "summary": "This official collection teaches AI coding assistants current WordPress development practice. Its skills cover block and block theme development, plugin architecture and security, the REST, Interactivity and Abilities APIs, WP-CLI operations, performance, static analysis and WordPress Playground. A router skill detects the type of project and points the agent to the right workflow. The text was generated with AI from official documentation, then reviewed and edited by WordPress contributors.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports Agent Skills, and a project for WordPress 7.0 or later with PHP 7.4 or later.",
+    "maker": "WordPress",
+    "license": "GPL-2.0-or-later",
+    "highlights": [
+      "Block and theme development",
+      "Plugin security guidance",
+      "REST and Interactivity API coverage",
+      "Project detection and routing",
+      "Helper scripts for checks"
+    ],
+    "useCases": [
+      "Building a custom block without invalid-block errors",
+      "Reviewing a plugin before submitting it to the directory",
+      "Running a site in WordPress Playground for testing"
+    ],
+    "gettingStarted": [
+      "Install the plugin development skill with the command on this page, or name another skill from the README.",
+      "Choose a project install to share the skills with a team.",
+      "Open a WordPress project and ask the agent for a change."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Google Antigravity"
+    ],
+    "limitations": [
+      "Aimed at WordPress 7.0 and later, so advice may not suit older sites."
+    ],
+    "links": {
+      "website": "https://wordpress.org",
+      "github": "https://github.com/WordPress/agent-skills"
+    },
+    "checked": "2026-12-21"
   }
 }

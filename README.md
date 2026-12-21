@@ -841,6 +841,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `npx skills add nvidia/skills --agent claude-code`
   - Codex: `npx skills add nvidia/skills --agent codex`
   - Gemini CLI: `npx skills add nvidia/skills --agent gemini-cli`
+- [WordPress Agent Skills](https://github.com/WordPress/agent-skills) - The WordPress project's Agent Skills for blocks, themes, plugins, the REST and Interactivity APIs, WP-CLI, performance and Playground. `OSS`
+  - npx: `npx skills add WordPress/agent-skills --skill wp-plugin-development`
 
 ### Skill Managers & Directories
 
