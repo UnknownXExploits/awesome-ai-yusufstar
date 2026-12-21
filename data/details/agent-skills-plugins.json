@@ -3973,5 +3973,46 @@
       "docs": "https://shopify.dev/docs/apps/build/ai-toolkit"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/TheQtCompanyRnD/agent-skills": {
+    "summary": "Qt AI Skills is the Qt Company's official set of skills for Qt software development and quality assurance. Review skills combine deterministic linting with deeper analysis of C++ and QML. Others generate and run Qt Quick tests, profile QML apps, set up CMake projects, write reference documentation and turn a Figma design system into QML controls. The repository also describes two MCP servers, one for Qt documentation lookup and one for live QML preview.",
+    "pricing": "Free under the BSD license or a Qt commercial license.",
+    "requirements": "An agent that supports Agent Skills. The profiling and test skills need a Qt 6 installation.",
+    "maker": "The Qt Company",
+    "license": "BSD-3-Clause OR LicenseRef-Qt-Commercial",
+    "highlights": [
+      "C++ and QML review with linting",
+      "Qt Quick test generation and runs",
+      "QML profiling",
+      "Figma to QML controls",
+      "Qt documentation MCP server"
+    ],
+    "useCases": [
+      "Reviewing a QML change for binding problems",
+      "Adding tests to a Qt Quick component",
+      "Moving a project from qmake habits to CMake"
+    ],
+    "gettingStarted": [
+      "Install the skills with a command on this page.",
+      "In Claude Code, install the development skills plugin after adding the marketplace.",
+      "Ask for a review of a QML or C++ file.",
+      "Read Qt's AI services terms before using the skills under a commercial license."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "Cursor"
+    ],
+    "limitations": [
+      "The profiler skill does not cover Qt Quick 3D.",
+      "Commercial license users must accept Qt's separate AI services terms."
+    ],
+    "links": {
+      "website": "https://www.qt.io",
+      "github": "https://github.com/TheQtCompanyRnD/agent-skills"
+    },
+    "checked": "2026-12-21"
   }
 }

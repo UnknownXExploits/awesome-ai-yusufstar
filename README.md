@@ -849,6 +849,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Shopify AI Toolkit](https://github.com/Shopify/shopify-ai-toolkit) - Shopify's official plugin and skills for building apps and themes, with docs and API schema search, code validation and store management through the CLI. `OSS`
   - Claude Code: `claude plugin install shopify-ai-toolkit@claude-plugins-official`
   - Codex: `codex plugin add shopify@openai-curated`
+- [Qt AI Skills](https://github.com/TheQtCompanyRnD/agent-skills) - The Qt Company's Agent Skills for Qt C++ and QML, covering code review, tests, profiling, CMake, documentation, UI design and Figma import. `OSS`
+  - npx: `npx skills add TheQtCompanyRnD/agent-skills`
+  - Claude Code: `/plugin marketplace add TheQtCompanyRnD/agent-skills`
+  - Gemini CLI: `gemini extensions install https://github.com/TheQtCompanyRnD/agent-skills`
 
 ### Skill Managers & Directories
 

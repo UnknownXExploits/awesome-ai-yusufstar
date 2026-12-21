@@ -2678,6 +2678,25 @@
         }
       ]
     },
+    "https://github.com/TheQtCompanyRnD/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add TheQtCompanyRnD/agent-skills",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add TheQtCompanyRnD/agent-skills",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Gemini CLI",
+          "command": "gemini extensions install https://github.com/TheQtCompanyRnD/agent-skills",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
