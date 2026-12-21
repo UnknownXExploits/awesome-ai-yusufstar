@@ -2706,6 +2706,25 @@
         }
       ]
     },
+    "https://github.com/astronomer/agents": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add astronomer/agents --skill '*'",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add astronomer/agents",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "uvx",
+          "command": "uvx astro-airflow-mcp --transport stdio",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

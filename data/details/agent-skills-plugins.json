@@ -4054,5 +4054,45 @@
       "pricing": "https://elevenlabs.io/pricing"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/astronomer/agents": {
+    "summary": "Astronomer's agent tooling for data engineering combines skills, an open-source Airflow MCP server and a command-line tool. The skills cover writing, testing and debugging DAGs, warehouse analysis, table profiling, upstream and downstream lineage, dbt projects through Cosmos and migration from Airflow 2 to 3. The MCP server works with any Airflow 2 or 3 REST API, including self-hosted installations. The Claude Code plugin also bundles a hosted server for Astro, Astronomer's managed Airflow platform.",
+    "pricing": "Free and open source; Astro is a paid platform and is optional.",
+    "requirements": "An agent that supports Agent Skills. The Airflow MCP server needs uv and access to an Airflow instance.",
+    "maker": "Astronomer",
+    "license": "Apache-2.0",
+    "highlights": [
+      "DAG authoring, testing and debugging",
+      "Lineage tracing",
+      "dbt through Cosmos",
+      "Airflow 2 to 3 migration",
+      "Airflow MCP server and CLI"
+    ],
+    "useCases": [
+      "Finding why a DAG run failed",
+      "Migrating DAGs to Airflow 3",
+      "Checking what breaks if a table changes"
+    ],
+    "gettingStarted": [
+      "Install the skills with a command on this page, or add the marketplace and then the data plugin in Claude Code.",
+      "Point the Airflow tools at an instance with its address and login.",
+      "Ask the agent to explain the latest failed run."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "Some skills are specific to Astro.",
+      "The hosted Astro server is a Labs feature and can trigger or delete runs."
+    ],
+    "links": {
+      "website": "https://www.astronomer.io",
+      "github": "https://github.com/astronomer/agents"
+    },
+    "checked": "2026-12-21"
   }
 }

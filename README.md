@@ -855,6 +855,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Gemini CLI: `gemini extensions install https://github.com/TheQtCompanyRnD/agent-skills`
 - [ElevenLabs Skills](https://github.com/elevenlabs/skills) - ElevenLabs' Agent Skills for text to speech, transcription, voice agents, dubbing, music, sound effects and voice changing through its API. `OSS`
   - npx: `npx skills add elevenlabs/skills`
+- [Astronomer Agents](https://github.com/astronomer/agents) - Astronomer's skills and MCP servers for Apache Airflow, covering DAG authoring, testing and debugging, lineage, dbt with Cosmos and Airflow 3 migration. `OSS`
+  - npx: `npx skills add astronomer/agents --skill '*'`
+  - Claude Code: `claude plugin marketplace add astronomer/agents`
+  - uvx: `uvx astro-airflow-mcp --transport stdio`
 
 ### Skill Managers & Directories
 
