@@ -3932,5 +3932,46 @@
       "github": "https://github.com/adobe/skills"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/Shopify/shopify-ai-toolkit": {
+    "summary": "The Shopify AI Toolkit connects coding agents to the Shopify platform. Its skills search Shopify's documentation and API schemas and validate GraphQL queries, Liquid templates and UI extensions against them. It can also manage a store through the Shopify CLI. The plugin updates itself as Shopify adds capabilities, and the skills can be installed on their own in agents without plugin support.",
+    "pricing": "Free and open source; running a store needs a Shopify plan.",
+    "requirements": "An agent with plugin or Agent Skills support. Store management needs the Shopify CLI and access to a store.",
+    "maker": "Shopify",
+    "license": "MIT",
+    "highlights": [
+      "Documentation and schema search",
+      "GraphQL, Liquid and UI extension validation",
+      "Store management through the CLI",
+      "Automatic updates",
+      "Plugins for several agents"
+    ],
+    "useCases": [
+      "Writing an Admin API query that validates",
+      "Editing a Liquid theme",
+      "Building a checkout or admin UI extension"
+    ],
+    "gettingStarted": [
+      "Install the plugin with a command on this page.",
+      "Read the README's telemetry section and opt out first if prompts should stay private.",
+      "Ask the agent to build or check a Shopify query."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Google Antigravity"
+    ],
+    "limitations": [
+      "Telemetry is on by default and can include search text, validated code and the latest user prompt; the README explains how to opt out.",
+      "Shopify does not accept outside pull requests."
+    ],
+    "links": {
+      "website": "https://shopify.dev",
+      "github": "https://github.com/Shopify/shopify-ai-toolkit",
+      "docs": "https://shopify.dev/docs/apps/build/ai-toolkit"
+    },
+    "checked": "2026-12-21"
   }
 }

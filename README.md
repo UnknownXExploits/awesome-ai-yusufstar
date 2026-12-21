@@ -846,6 +846,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Adobe Skills](https://github.com/adobe/skills) - Adobe's Agent Skills and plugins for Experience Manager, Edge Delivery Services, Commerce, App Builder, Analytics, Workfront and Firefly workflows. `OSS`
   - Claude Code: `/plugin marketplace add adobe/skills`
   - npx: `npx skills add adobe/skills --all`
+- [Shopify AI Toolkit](https://github.com/Shopify/shopify-ai-toolkit) - Shopify's official plugin and skills for building apps and themes, with docs and API schema search, code validation and store management through the CLI. `OSS`
+  - Claude Code: `claude plugin install shopify-ai-toolkit@claude-plugins-official`
+  - Codex: `codex plugin add shopify@openai-curated`
 
 ### Skill Managers & Directories
 
