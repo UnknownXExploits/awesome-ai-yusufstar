@@ -3813,5 +3813,46 @@
       "github": "https://github.com/elastic/agent-skills"
     },
     "checked": "2026-12-17"
+  },
+  "https://github.com/NVIDIA/skills": {
+    "summary": "NVIDIA's official catalog of agent skills and plugins teaches coding agents to use NVIDIA software. It covers physical AI and robotics, simulation, CUDA-X libraries such as cuOpt, RAG and AI blueprints, and platform tools. Skills install one at a time, while plugins bundle a product's skills with a local MCP server where the product needs one. A finder skill searches the catalog and suggests what to install.",
+    "pricing": "Free; some of the products the skills cover need NVIDIA hardware or separate licenses.",
+    "requirements": "An agent that supports Agent Skills and a current version of the skills installer (1.5.16 or newer).",
+    "maker": "NVIDIA",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "highlights": [
+      "Hundreds of skills across products",
+      "Per-product plugins",
+      "Finder skill for the catalog",
+      "NVIDIA verification process",
+      "Works with many coding agents"
+    ],
+    "useCases": [
+      "Writing an optimization model with cuOpt",
+      "Setting up a robotics or simulation workflow",
+      "Finding the right NVIDIA tool for a task"
+    ],
+    "gettingStarted": [
+      "Run a command on this page and pick the skills to install.",
+      "Start with the finder skill if the right one is not clear.",
+      "Reload skills or restart the agent before using them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "Google Antigravity"
+    ],
+    "limitations": [
+      "The catalog is large, so installing everything adds clutter to the agent's skill list.",
+      "Many skills assume NVIDIA GPUs or accounts."
+    ],
+    "links": {
+      "website": "https://www.nvidia.com",
+      "github": "https://github.com/NVIDIA/skills",
+      "docs": "https://docs.nvidia.com/skills"
+    },
+    "checked": "2026-12-21"
   }
 }

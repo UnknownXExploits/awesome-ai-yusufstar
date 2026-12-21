@@ -837,6 +837,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Elastic Agent Skills](https://github.com/elastic/agent-skills) - Elastic's Agent Skills for Elasticsearch, Kibana, Elastic Observability, Elastic Security and Elastic Cloud, covering ES|QL, index design, ingest, relevance tuning and alerting. `OSS`
   - Claude Code: `claude plugin marketplace add https://github.com/elastic/agent-skills`
   - Claude Code: `claude plugin install elastic-elasticsearch@elastic-agent-skills`
+- [NVIDIA Skills](https://github.com/NVIDIA/skills) - NVIDIA's verified Agent Skills and plugins for its own software, covering CUDA-X libraries, robotics, simulation, RAG blueprints and platform tools. `OSS`
+  - Claude Code: `npx skills add nvidia/skills --agent claude-code`
+  - Codex: `npx skills add nvidia/skills --agent codex`
+  - Gemini CLI: `npx skills add nvidia/skills --agent gemini-cli`
 
 ### Skill Managers & Directories
 

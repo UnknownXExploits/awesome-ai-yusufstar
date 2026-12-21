@@ -2622,6 +2622,25 @@
         }
       ]
     },
+    "https://github.com/NVIDIA/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "npx skills add nvidia/skills --agent claude-code",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Codex",
+          "command": "npx skills add nvidia/skills --agent codex",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Gemini CLI",
+          "command": "npx skills add nvidia/skills --agent gemini-cli",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
