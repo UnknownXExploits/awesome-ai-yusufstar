@@ -569,6 +569,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [VictoriaMetrics MCP Server](https://github.com/VictoriaMetrics/mcp-victoriametrics) - VictoriaMetrics' server for querying metrics, exploring labels and cardinality, testing alerting rules and searching embedded docs on a VictoriaMetrics instance. `OSS`
 - [Panther MCP Server](https://github.com/panther-labs/mcp-panther) - Panther's server for its cloud SIEM, letting an agent write and tune detections, query security logs in the data lake and triage alerts. `Paid`
 - [Kong Konnect MCP Server](https://developer.konghq.com/konnect-platform/konnect-mcp/) - Kong's hosted regional server for querying Konnect gateway entities, tracing API performance, querying traffic analytics, searching Kong docs and editing Dev Portal pages. `Paid`
+- [Argo CD MCP Server](https://github.com/argoproj-labs/mcp-for-argocd) - Argo project server for listing, inspecting, creating and syncing Argo CD applications and reading their logs, events and resource trees. `OSS`
 
 ### Productivity & Knowledge
 

@@ -7434,5 +7434,44 @@
       "docs": "https://neo4j.com/docs/mcp/current/"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/argoproj-labs/mcp-for-argocd": {
+    "summary": "This server from the Argo project's labs organization connects AI assistants to an Argo CD instance. It can list clusters and applications, read an application's resource tree, events and workload logs, and create, update, delete or sync applications. It supports stdio and HTTP transports and can address several Argo CD instances through a token registry. A read-only setting removes the tools that change anything. It was first built and donated by engineers from Akuity.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js 18 or later, and an Argo CD instance with an API token.",
+    "maker": "Argo Project (argoproj-labs)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Application create, update and sync",
+      "Resource tree, events and workload logs",
+      "Read-only mode",
+      "Several instances through a token registry",
+      "Stdio and HTTP transports"
+    ],
+    "useCases": [
+      "Finding why an application is out of sync",
+      "Reading pod logs for a failing deployment",
+      "Syncing an application from chat"
+    ],
+    "gettingStarted": [
+      "Create an Argo CD API token with limited permissions.",
+      "Copy the client configuration from the project's README and add the instance address and token.",
+      "Turn on read-only mode for a first try.",
+      "Ask the agent for the applications that are not healthy."
+    ],
+    "worksWith": [
+      "Cursor",
+      "VS Code",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "Without read-only mode an agent can delete applications.",
+      "Setup needs an instance address and token, so no one-line command is listed here."
+    ],
+    "links": {
+      "website": "https://argoproj.github.io/cd/",
+      "github": "https://github.com/argoproj-labs/mcp-for-argocd"
+    },
+    "checked": "2026-12-21"
   }
 }
