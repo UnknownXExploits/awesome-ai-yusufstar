@@ -1002,6 +1002,20 @@
         }
       ]
     },
+    "https://github.com/laravel/boost": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add -s local -t stdio laravel-boost php artisan boost:mcp",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add laravel-boost -- php \"artisan\" \"boost:mcp\"",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

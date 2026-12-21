@@ -449,6 +449,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Resend MCP Server](https://github.com/resend/resend-mcp) - Resend's official hosted and local server for sending and receiving email and managing contacts, broadcasts and domains from an agent. `Freemium`
   - Claude Code: `claude mcp add --transport http resend https://mcp.resend.com/mcp`
   - Codex: `codex mcp add resend --url https://mcp.resend.com/mcp`
+- [Laravel Boost](https://github.com/laravel/boost) - Laravel's official package that gives coding agents an MCP server for the running app, version-aware documentation search, guidelines and skills. `OSS`
+  - Claude Code: `claude mcp add -s local -t stdio laravel-boost php artisan boost:mcp`
+  - Codex: `codex mcp add laravel-boost -- php "artisan" "boost:mcp"`
 
 ### Databases & Data
 

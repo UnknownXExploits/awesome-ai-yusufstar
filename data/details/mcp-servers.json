@@ -7473,5 +7473,47 @@
       "github": "https://github.com/argoproj-labs/mcp-for-argocd"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/laravel/boost": {
+    "summary": "Laravel Boost is a development package from the Laravel team that connects coding agents to a Laravel application. Its MCP server can read the database schema, run queries, and read application logs, browser logs and the last error. A documentation search tool covers more than 17,000 pieces of Laravel ecosystem information and matches results to the packages installed in the project. The installer also writes AI guidelines and agent skills for the agents chosen during setup.",
+    "pricing": "Free and open source.",
+    "requirements": "PHP 8.2 or later and a Laravel 12 or 13 application.",
+    "maker": "Laravel",
+    "license": "MIT",
+    "highlights": [
+      "Database schema and query tools",
+      "Log and last-error access",
+      "Documentation search by installed package",
+      "Generated guidelines and skills",
+      "Project rules that agents can record"
+    ],
+    "useCases": [
+      "Writing Laravel code against the installed versions",
+      "Debugging an exception from the application log",
+      "Giving a team the same agent guidelines"
+    ],
+    "gettingStarted": [
+      "Add the package as a development dependency with Composer.",
+      "Run Boost's install step through Artisan and pick the agents in use.",
+      "Use the client commands on this page only if the agent did not pick the server up.",
+      "Update the guidelines after upgrading Laravel packages."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Junie"
+    ],
+    "limitations": [
+      "Works inside a Laravel project only.",
+      "The query tool runs against the app's configured database, so point it at development data."
+    ],
+    "links": {
+      "website": "https://laravel.com",
+      "github": "https://github.com/laravel/boost",
+      "docs": "https://laravel.com/docs/boost"
+    },
+    "checked": "2026-12-21"
   }
 }
