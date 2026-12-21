@@ -7393,5 +7393,46 @@
       "pricing": "https://resend.com/pricing"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/neo4j/mcp": {
+    "summary": "Neo4j MCP is the vendor's own server for connecting MCP clients to a Neo4j graph database. It has four tools: reading the schema, running read-only Cypher, running write Cypher, and listing Graph Data Science procedures. Write access can be switched off with a read-only setting. It works with Neo4j Aura, Neo4j Desktop and self-managed databases, over stdio or HTTP.",
+    "pricing": "Free and open source; Neo4j itself has free and paid editions.",
+    "requirements": "A running Neo4j database with the APOC plugin. Graph Data Science is optional.",
+    "maker": "Neo4j",
+    "license": "GPL-3.0-only",
+    "highlights": [
+      "Schema introspection",
+      "Separate read and write tools",
+      "Read-only mode",
+      "Stdio and HTTP modes",
+      "Works with Aura and self-managed databases"
+    ],
+    "useCases": [
+      "Exploring an unfamiliar graph in plain language",
+      "Drafting and testing Cypher queries",
+      "Giving an assistant a knowledge graph as a source"
+    ],
+    "gettingStarted": [
+      "Install the server with a command on this page.",
+      "Set the connection address, user and password in the client's configuration.",
+      "Turn on read-only mode for a first connection.",
+      "Ask the agent to describe the graph's labels and relationships."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "The read-only check relies on Neo4j's own query classification, so custom procedures marked wrongly can get past it.",
+      "Requires the APOC plugin."
+    ],
+    "links": {
+      "website": "https://neo4j.com",
+      "github": "https://github.com/neo4j/mcp",
+      "docs": "https://neo4j.com/docs/mcp/current/"
+    },
+    "checked": "2026-12-21"
   }
 }

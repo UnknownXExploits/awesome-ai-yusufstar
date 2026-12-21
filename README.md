@@ -500,6 +500,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) - Amplitude's hosted server for querying product analytics, running funnels and retention, reading experiments and managing charts, dashboards and the tracking plan. `Freemium`
   - Claude Code: `claude mcp add --transport http --scope user Amplitude https://mcp.amplitude.com/mcp`
   - Codex: `codex mcp add amplitude --url https://mcp.amplitude.com/mcp`
+- [Neo4j MCP](https://github.com/neo4j/mcp) - Neo4j's official server for inspecting a graph database's schema and running read or write Cypher queries from an agent. `OSS`
+  - pip: `pip install neo4j-mcp-server`
+  - uvx: `uvx neo4j-mcp-server`
+  - Homebrew: `brew install neo4j-mcp`
 
 ### Cloud & Infrastructure
 
