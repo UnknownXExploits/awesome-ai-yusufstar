@@ -1572,5 +1572,45 @@
       "website": "https://www.mcp-for-blender.com/"
     },
     "checked": "2026-12-10"
+  },
+  "https://www.seeles.ai/3d-generator": {
+    "summary": "Seele AI's 3D generator turns a reference image into a textured 3D model for games or 3D printing. The same workspace covers quad retopology with a polygon count you set, UV unwrapping, PBR texture generation, splitting a model into parts, repair before printing and auto-rigging. It belongs to a wider platform whose main product, SeeleAgent, generates playable games from prompts, images or existing projects. The free plan is a trial of the tools rather than a way to get assets out: model downloads need a paid plan, and commercial use needs the Pro plan or higher.",
+    "pricing": "The Free plan gives 360 Koins (credits) on sign-in with limited 3D generation and no model downloads. Standard is $20 a month, Pro $100 and Ultra $200, with lower annual prices. Commercial use of generated assets starts at Pro, and reselling standalone assets needs Ultra. The API is billed separately.",
+    "requirements": "A web browser and a Seele account.",
+    "maker": "SEELE Technology Limited (Hong Kong)",
+    "highlights": [
+      "Image-to-3D with PBR materials and textures up to 8K",
+      "Quad retopology from 500 to 10,000 faces",
+      "Auto-rigging for characters and props",
+      "Automatic UV unwrapping and part splitting",
+      "Exports FBX, GLB, OBJ and STL"
+    ],
+    "useCases": [
+      "Turning concept art into game props and characters",
+      "Rigging a generated character for animation",
+      "Preparing a generated model for 3D printing",
+      "Making assets for a game built on the same platform"
+    ],
+    "gettingStarted": [
+      "Open the 3D generator page and upload a reference image.",
+      "Sign in to start the generation; new accounts receive free Koins.",
+      "Adjust topology, textures or rigging in the 3D studio.",
+      "On a paid plan, download the model in a format such as FBX, GLB or STL."
+    ],
+    "worksWith": [
+      "Unity",
+      "Unreal Engine",
+      "Blender"
+    ],
+    "limitations": [
+      "The Free plan does not include 3D model downloads.",
+      "Commercial use of generated assets requires an active Pro or Ultra subscription."
+    ],
+    "links": {
+      "website": "https://www.seeles.ai/",
+      "docs": "https://www.seeles.ai/docs",
+      "pricing": "https://www.seeles.ai/upgrade"
+    },
+    "checked": "2026-12-21"
   }
 }

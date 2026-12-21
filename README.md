@@ -1372,6 +1372,7 @@ Text-to-3D and image-to-3D, AI texturing, rigging and motion generation.
 - [Rodin (Hyper3D)](https://hyper3d.ai/) - Image- and text-to-3D generator (Gen-2.5) that outputs clean topology, UVs and PBR materials. `Freemium`
 - [Sloyd](https://www.sloyd.ai/) - Text- and image-to-3D aimed at game props, with refinement, texturing, rigging and export. `Freemium`
 - [Kaedim](https://www.kaedim3d.com/) - Production service that combines AI generation with artist cleanup to deliver game-ready assets for studios. `Paid`
+- [Seele AI](https://www.seeles.ai/3d-generator) - Image-to-3D generator with PBR texturing, retopology, UV unwrapping and auto-rigging, part of a browser-based platform that also generates games from prompts. `Freemium`
 
 ### Texturing & PBR Materials
 
