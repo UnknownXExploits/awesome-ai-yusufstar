@@ -452,6 +452,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Laravel Boost](https://github.com/laravel/boost) - Laravel's official package that gives coding agents an MCP server for the running app, version-aware documentation search, guidelines and skills. `OSS`
   - Claude Code: `claude mcp add -s local -t stdio laravel-boost php artisan boost:mcp`
   - Codex: `codex mcp add laravel-boost -- php "artisan" "boost:mcp"`
+- [WordPress MCP Adapter](https://github.com/WordPress/mcp-adapter) - The official WordPress package that exposes a site's registered abilities to AI agents as MCP tools, resources and prompts. `OSS`
 
 ### Databases & Data
 

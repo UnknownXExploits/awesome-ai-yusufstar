@@ -7515,5 +7515,46 @@
       "docs": "https://laravel.com/docs/boost"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/WordPress/mcp-adapter": {
+    "summary": "The MCP Adapter is the WordPress project's bridge between the Abilities API in WordPress core and the Model Context Protocol. Abilities registered by core, plugins or themes become MCP tools, resources and prompts. A default server is created automatically, and developers can define more servers with their own transports and permissions. Clients connect over HTTP or through WP-CLI over stdio.",
+    "pricing": "Free and open source.",
+    "requirements": "WordPress 6.9 or later and PHP 7.4 or later.",
+    "maker": "WordPress",
+    "license": "GPL-2.0-or-later",
+    "highlights": [
+      "Built on the core Abilities API",
+      "HTTP and stdio transports",
+      "Multiple servers per site",
+      "Per-ability permission checks",
+      "Abilities are private by default"
+    ],
+    "useCases": [
+      "Letting an agent manage content on a WordPress site",
+      "Exposing a plugin's features to AI clients",
+      "Testing abilities locally through WP-CLI"
+    ],
+    "gettingStarted": [
+      "Install and activate the plugin from the project's latest release; the docs show the WP-CLI step.",
+      "Mark the abilities an agent may use as public.",
+      "Connect a client over HTTP or through WP-CLI.",
+      "Use a WordPress user with limited capabilities for the connection."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Abilities must be registered and made public before a client can use them.",
+      "Before version 1.0, releases can need migration steps."
+    ],
+    "links": {
+      "website": "https://make.wordpress.org/ai/",
+      "github": "https://github.com/WordPress/mcp-adapter",
+      "docs": "https://github.com/WordPress/mcp-adapter/blob/trunk/docs/getting-started/README.md"
+    },
+    "checked": "2026-12-21"
   }
 }
