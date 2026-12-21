@@ -2650,6 +2650,20 @@
         }
       ]
     },
+    "https://github.com/adobe/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add adobe/skills",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add adobe/skills --all",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
