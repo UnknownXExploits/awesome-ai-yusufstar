@@ -443,6 +443,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [SonarQube MCP Server](https://github.com/SonarSource/sonarqube-mcp-server) - Sonar's official server for reading SonarQube issues, quality gates, coverage and security hotspots and for analyzing code snippets from an agent. `Freemium`
   - Claude Code: `claude plugin install sonarqube@claude-plugins-official`
   - Gemini CLI: `gemini extensions install https://github.com/SonarSource/sonarqube-agent-plugins`
+- [Microsoft Learn MCP Server](https://github.com/MicrosoftDocs/mcp) - Microsoft's hosted server for searching and reading official Microsoft and Azure documentation and code samples, with no sign-in or API key. `Free`
+  - Claude Code: `/plugin install microsoft-docs@claude-plugins-official`
+  - Codex: `codex mcp add "microsoft-learn" --url "https://learn.microsoft.com/api/mcp"`
 
 ### Databases & Data
 

@@ -7310,5 +7310,46 @@
       "docs": "https://docs.sonarsource.com/sonarqube-mcp-server"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/MicrosoftDocs/mcp": {
+    "summary": "The Microsoft Learn MCP Server gives AI assistants direct access to Microsoft's official documentation. Three tools search the docs, fetch a full page as Markdown and find code samples, with an optional programming language filter. It is a remote server over streamable HTTP and needs no account. The same repository holds three agent skills and a command-line tool that offers the same searches without an MCP client.",
+    "pricing": "Free, with no API key.",
+    "requirements": "An MCP client that supports remote servers over streamable HTTP.",
+    "maker": "Microsoft",
+    "license": "CC-BY-4.0 (docs), MIT (code)",
+    "highlights": [
+      "No sign-in or key",
+      "Docs search and full-page fetch",
+      "Code sample search",
+      "Agent skills and CLI included",
+      "Built into recent Visual Studio versions"
+    ],
+    "useCases": [
+      "Checking Azure limits and service availability",
+      "Finding current .NET API usage",
+      "Getting Azure CLI steps from the official docs"
+    ],
+    "gettingStarted": [
+      "Add the server with a command on this page.",
+      "Ask a question about a Microsoft product and request sources.",
+      "Add a rule to the agent's instructions if it does not call the tools on its own."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "VS Code",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Covers Microsoft's own documentation only.",
+      "Tool names and parameters can change, so custom clients should discover them at runtime."
+    ],
+    "links": {
+      "website": "https://learn.microsoft.com",
+      "github": "https://github.com/MicrosoftDocs/mcp",
+      "docs": "https://learn.microsoft.com/training/support/mcp"
+    },
+    "checked": "2026-12-21"
   }
 }

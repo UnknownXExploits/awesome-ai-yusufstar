@@ -968,6 +968,23 @@
         }
       ]
     },
+    "https://github.com/MicrosoftDocs/mcp": {
+      "hosts": [
+        "microsoft.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install microsoft-docs@claude-plugins-official",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add \"microsoft-learn\" --url \"https://learn.microsoft.com/api/mcp\"",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
