@@ -7227,5 +7227,46 @@
       "pricing": "https://konghq.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://github.com/getsentry/MobileBuildMCP": {
+    "summary": "MobileBuildMCP, known until recently as XcodeBuildMCP, gives coding agents tools for working on iOS and macOS projects. One package ships both an MCP server and a command-line tool. Tools are grouped into workflows such as simulator, device, UI automation and debugging, which can be switched on or off in a project config file. The build-and-run tools compile a scheme, install the app, launch it and capture its logs. Two optional agent skills explain the MCP tools and the CLI to an agent.",
+    "pricing": "Free and open source.",
+    "requirements": "macOS 14.5 or later, Xcode 16 or later, and Node.js 18 or later unless installed with Homebrew.",
+    "maker": "Sentry",
+    "license": "MIT",
+    "highlights": [
+      "Simulator, device and macOS builds",
+      "MCP server and CLI in one package",
+      "UI automation and debugging workflows",
+      "Log capture from launched apps",
+      "Optional agent skills"
+    ],
+    "useCases": [
+      "Letting an agent fix a build error and rerun the app",
+      "Running tests on a chosen simulator",
+      "Checking a UI change from the agent"
+    ],
+    "gettingStarted": [
+      "Add the server to the client with a command on this page.",
+      "Open the agent in the folder that holds the Xcode project.",
+      "Ask it to list the schemes, then build and run one on a simulator.",
+      "Set up code signing in Xcode before using the device tools."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "Runs on macOS only.",
+      "Runtime error telemetry goes to Sentry unless it is turned off, and Xcode macro validation is skipped during builds."
+    ],
+    "links": {
+      "github": "https://github.com/getsentry/MobileBuildMCP",
+      "docs": "https://github.com/getsentry/xcodebuildmcp.com/blob/main/app/docs/_content/installation.mdx"
+    },
+    "checked": "2026-12-21"
   }
 }

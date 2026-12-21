@@ -436,6 +436,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Clerk MCP Server](https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server) - Clerk's hosted server for creating and configuring Clerk applications, managing users and Organizations, setting up production domains and getting SDK snippets. `Freemium`
   - Claude Code: `claude mcp add clerk --transport http https://mcp.clerk.com/mcp`
   - Codex: `codex mcp add clerk --url https://mcp.clerk.com/mcp`
+- [MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) - Sentry's server and CLI, formerly XcodeBuildMCP, for building, testing, running and debugging iOS and macOS projects on simulators and devices. `OSS`
+  - Claude Code: `claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
+  - Codex: `codex mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
+  - npm: `npm install -g mobilebuildmcp@latest`
 
 ### Databases & Data
 

@@ -935,6 +935,25 @@
         }
       ]
     },
+    "https://github.com/getsentry/MobileBuildMCP": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp",
+          "approved": "2026-12-21"
+        },
+        {
+          "label": "npm",
+          "command": "npm install -g mobilebuildmcp@latest",
+          "approved": "2026-12-21"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
