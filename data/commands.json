@@ -2825,6 +2825,25 @@
         }
       ]
     },
+    "https://github.com/qdrant/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add qdrant/skills",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add qdrant/skills",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install qdrant@qdrant",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

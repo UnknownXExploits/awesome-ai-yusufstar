@@ -882,6 +882,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Redis Agent Skills](https://github.com/redis/agent-skills) - Redis's Agent Skills for data structures, connections, search and vector similarity, semantic caching, clustering and security, plus Redis Iris agent memory and routing. `OSS`
   - npx: `npx skills add redis/agent-skills`
   - Claude Code: `/plugin install redis-development@claude-plugins-official`
+- [Qdrant Skills](https://github.com/qdrant/skills) - Qdrant's Agent Skills for engineering decisions in vector search, such as quantization, sharding, tenant isolation, hybrid search and model migration. `OSS`
+  - npx: `npx skills add qdrant/skills`
+  - Claude Code: `/plugin marketplace add qdrant/skills`
+  - Claude Code: `/plugin install qdrant@qdrant`
 
 ### Skill Managers & Directories
 

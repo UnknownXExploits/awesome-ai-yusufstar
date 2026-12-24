@@ -4246,5 +4246,42 @@
       "github": "https://github.com/redis/agent-skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/qdrant/skills": {
+    "summary": "Qdrant's official Agent Skills, written as the handbook of a solutions architect rather than as tutorials. They help coding agents decide when and why to use features such as quantization, sharding, tenant isolation, hybrid search and embedding model migration, and point to the right part of the Qdrant documentation. A Qdrant Advisor skill searches the published skills live instead of bundling them. The Claude Code plugin also bundles hosted MCP servers for the Qdrant docs and Qdrant Cloud.",
+    "pricing": "Free and open source; Qdrant Cloud has a free tier and paid plans.",
+    "requirements": "An agent that supports Agent Skills.",
+    "maker": "Qdrant",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Architecture guidance for vector search",
+      "Quantization and sharding decisions",
+      "Hybrid search",
+      "Live Qdrant Advisor skill",
+      "Docs and Cloud MCP servers in the plugin"
+    ],
+    "useCases": [
+      "Choosing a multitenancy design",
+      "Tuning memory use with quantization",
+      "Migrating to a new embedding model"
+    ],
+    "gettingStarted": [
+      "Install all skills with the skills CLI, or add the Qdrant marketplace in Claude Code and install the plugin.",
+      "Describe the vector search problem or symptom to the agent.",
+      "Let the agent follow the skill to the relevant documentation."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "The skills are under active development and may change between versions."
+    ],
+    "links": {
+      "website": "https://skills.qdrant.tech",
+      "github": "https://github.com/qdrant/skills"
+    },
+    "checked": "2026-12-24"
   }
 }
