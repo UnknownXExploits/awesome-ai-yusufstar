@@ -890,6 +890,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude mcp add Sanity -t http https://mcp.sanity.io --scope user`
   - Codex: `codex mcp add Sanity --url https://mcp.sanity.io`
   - npx: `npx skills add sanity-io/agent-toolkit`
+- [Runway Dev Skills](https://github.com/runwayml/skills) - Runway's plugin of skills and an MCP server for building video, image and audio generation into apps with the Runway API, model routers, recipes and real-time avatars. `OSS`
+  - Claude Code: `claude plugin marketplace add runwayml/skills`
+  - Claude Code: `claude plugin install runway-api@runway-dev`
 
 ### Skill Managers & Directories
 

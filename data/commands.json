@@ -2866,6 +2866,20 @@
         }
       ]
     },
+    "https://github.com/runwayml/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add runwayml/skills",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install runway-api@runway-dev",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

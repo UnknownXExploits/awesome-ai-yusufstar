@@ -4326,5 +4326,43 @@
       "pricing": "https://www.sanity.io/pricing"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/runwayml/skills": {
+    "summary": "Runway's official plugin for coding agents that integrate its developer API. The skills show the agent how to use the official SDKs and how to build with models, Model Routers, Recipes, Workflows and real-time avatars, including models from other labs offered through Runway. The Runway Dev MCP server connects to a Developer Portal account to look up models, prices and limits, set up routers with an optional credit cap and inspect failed tasks. The Claude plugin leaves live generations to the user's own application.",
+    "pricing": "The plugin is free and open source; API generations are billed per use in credits.",
+    "requirements": "A Runway Developer Portal account and an agent that supports plugins or Agent Skills.",
+    "maker": "Runway",
+    "license": "MIT",
+    "highlights": [
+      "Runway API integration skills",
+      "Model Routers with credit caps",
+      "Recipes and Workflows",
+      "Real-time avatars",
+      "Developer Portal MCP server"
+    ],
+    "useCases": [
+      "Adding text-to-video to a web app",
+      "Choosing a model by cost or speed",
+      "Debugging a failed generation task"
+    ],
+    "gettingStarted": [
+      "Add Runway's marketplace in Claude Code and install the plugin.",
+      "Run the setup skill and finish browser sign-in yourself.",
+      "Ask the agent to integrate a video model into your app."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Replit"
+    ],
+    "limitations": [
+      "Installing the plugin does not configure an API key for your application."
+    ],
+    "links": {
+      "website": "https://dev.runwayml.com",
+      "github": "https://github.com/runwayml/skills"
+    },
+    "checked": "2026-12-24"
   }
 }
