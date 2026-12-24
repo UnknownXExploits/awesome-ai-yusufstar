@@ -1016,6 +1016,18 @@
         }
       ]
     },
+    "https://github.com/bitrise-io/bitrise-mcp": {
+      "hosts": [
+        "bitrise.io"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http bitrise \"https://mcp.bitrise.io/?toolset=all\"",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

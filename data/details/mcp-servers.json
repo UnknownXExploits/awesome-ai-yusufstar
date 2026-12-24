@@ -7638,5 +7638,47 @@
       "pricing": "https://snyk.io/plans/"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/bitrise-io/bitrise-mcp": {
+    "summary": "Bitrise's official MCP server for the Bitrise API, the mobile CI/CD platform. Agents can manage apps, start and inspect builds, read logs and artifacts, and manage workspace members. The recommended remote server uses OAuth, so no personal access token has to be pasted; a local stdio server built with Go uses a token instead. Install guides cover Claude, VS Code, Cursor, Windsurf, Gemini CLI, Codex and Kiro.",
+    "pricing": "The server is free and open source; it needs a Bitrise account, and Bitrise plans are listed on its pricing page.",
+    "requirements": "A Bitrise account; Go for the local server.",
+    "maker": "Bitrise",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with OAuth",
+      "Build and log inspection",
+      "Artifact access",
+      "Workspace member management",
+      "Tool documentation with output schemas"
+    ],
+    "useCases": [
+      "Explaining why the last iOS build failed",
+      "Checking main-branch build success rates",
+      "Triggering a build from the editor"
+    ],
+    "gettingStarted": [
+      "Add the hosted server to your agent.",
+      "Sign in to Bitrise in the browser on first use.",
+      "Ask about your latest failed build."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "VS Code",
+      "Cursor",
+      "Windsurf",
+      "Gemini CLI",
+      "Codex"
+    ],
+    "limitations": [
+      "The local server does not support the browser OAuth flow."
+    ],
+    "links": {
+      "website": "https://bitrise.io",
+      "github": "https://github.com/bitrise-io/bitrise-mcp",
+      "pricing": "https://bitrise.io/pricing"
+    },
+    "checked": "2026-12-24"
   }
 }
