@@ -323,6 +323,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Codex: `codex mcp add browserless --url https://mcp.browserless.io/mcp`
 - [Social Fetch MCP](https://www.socialfetch.dev/docs/integrations/mcp) - Social Fetch's hosted server for public profiles, posts, comments, transcripts and search results from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. `Freemium`
   - Claude Code: `claude mcp add --transport http socialfetch https://api.socialfetch.dev/mcp`
+- [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) - TinyFish's server that extracts structured data from a web page with AgentQL, given a URL and a description of the fields. `Freemium`
+  - npm: `npm install -g agentql-mcp`
 
 ### Developer Tools & Git
 

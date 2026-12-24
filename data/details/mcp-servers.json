@@ -7680,5 +7680,43 @@
       "pricing": "https://bitrise.io/pricing"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/tinyfish-io/agentql-mcp": {
+    "summary": "The official MCP server for AgentQL, TinyFish's query language and API for web data extraction. It exposes one tool that takes a URL and a prompt describing the data and its fields, and returns structured data from the page. It runs locally through npm and calls the AgentQL API with an API key from the AgentQL Dev Portal. Setup guides cover Claude Desktop, VS Code, Cursor and Windsurf.",
+    "pricing": "The server is open source; the AgentQL API has a free trial and a Starter plan with a small monthly allowance, then per-call pricing and paid plans.",
+    "requirements": "Node.js and an AgentQL API key.",
+    "maker": "TinyFish",
+    "license": "MIT",
+    "highlights": [
+      "Structured extraction from any URL",
+      "Prompt-described fields",
+      "Single focused tool",
+      "Local npm package"
+    ],
+    "useCases": [
+      "Pulling product listings into JSON",
+      "Collecting contact details from pages",
+      "Turning a table on a page into records"
+    ],
+    "gettingStarted": [
+      "Get an API key from the AgentQL Dev Portal.",
+      "Install the package and add it to your MCP client with the key in its environment.",
+      "Ask the agent to extract fields from a page."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Each extraction uses AgentQL API calls."
+    ],
+    "links": {
+      "website": "https://www.agentql.com",
+      "github": "https://github.com/tinyfish-io/agentql-mcp",
+      "pricing": "https://www.agentql.com/pricing"
+    },
+    "checked": "2026-12-24"
   }
 }

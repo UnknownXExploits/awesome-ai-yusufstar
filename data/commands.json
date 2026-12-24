@@ -439,6 +439,15 @@
         }
       ]
     },
+    "https://github.com/tinyfish-io/agentql-mcp": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g agentql-mcp",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"
