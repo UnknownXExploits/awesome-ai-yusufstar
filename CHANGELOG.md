@@ -6,8 +6,9 @@ New tools, removals and fixes, newest first. Watch the repo (Custom → Releases
 
 - 11 new entries: the official MCP Apps extension and SDK, Snyk's and Bitrise's MCP servers, and official skill collections from Salesforce, AMD, Microsoft Dataverse, Redis, Qdrant, Sanity and Runway, each checked against its own docs.
 - MCP Servers, MCP Tooling: MCP Apps.
-- MCP Servers, Developer Tools & Git: Snyk Studio MCP, Bitrise MCP Server. Browser & Web: AgentQL MCP.
+- MCP Servers, Developer Tools & Git: Snyk Studio MCP, Bitrise MCP Server.
 - Agent Skills, Official Collections: Salesforce Skills, AMD Skills, Dataverse Skills, Redis Agent Skills, Qdrant Skills, Sanity Agent Toolkit, Runway Dev Skills.
+- MCP Servers, Browser & Web: AgentQL MCP.
 - Checked the last commit date and README of every listed GitHub repository; nothing removed.
 
 ## 2026-12-21
