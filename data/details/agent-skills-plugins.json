@@ -4283,5 +4283,48 @@
       "github": "https://github.com/qdrant/skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/sanity-io/agent-toolkit": {
+    "summary": "Sanity's collection of resources for AI agents building with the Sanity content platform. The hosted MCP server gives agents access to a project's content, datasets, releases and schemas, together with current agent rules. The Agent Skills cover Sanity development, content modeling, SEO and answer engine optimization, and experimentation, with integration guides and best-practice rules. Plugins for Claude Code, Cursor and Codex bundle the server, skills and slash commands.",
+    "pricing": "The toolkit is free and open source; Sanity has a free plan and paid plans.",
+    "requirements": "A Sanity account and project; the MCP server signs in with OAuth.",
+    "maker": "Sanity",
+    "license": "MIT",
+    "highlights": [
+      "Hosted MCP server with OAuth",
+      "Content modeling skills",
+      "SEO and AEO guidance",
+      "Plugins for Claude Code, Cursor and Codex",
+      "Slash commands"
+    ],
+    "useCases": [
+      "Designing a content schema",
+      "Querying and editing documents in a dataset",
+      "Setting up a new Sanity project with an agent"
+    ],
+    "gettingStarted": [
+      "Add the hosted MCP server to your agent and sign in on next launch.",
+      "Install the skills or the plugin for best-practice guidance.",
+      "Ask the agent to inspect your schema or content."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Lovable",
+      "v0",
+      "Replit"
+    ],
+    "limitations": [
+      "The MCP server acts on live project content, including writes."
+    ],
+    "links": {
+      "website": "https://www.sanity.io",
+      "github": "https://github.com/sanity-io/agent-toolkit",
+      "docs": "https://www.sanity.io/docs/ai/mcp-server",
+      "pricing": "https://www.sanity.io/pricing"
+    },
+    "checked": "2026-12-24"
   }
 }

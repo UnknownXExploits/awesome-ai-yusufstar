@@ -886,6 +886,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add qdrant/skills`
   - Claude Code: `/plugin marketplace add qdrant/skills`
   - Claude Code: `/plugin install qdrant@qdrant`
+- [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) - Sanity's hosted MCP server, Agent Skills and plugins for working with Sanity projects, content modeling, SEO and experimentation. `OSS`
+  - Claude Code: `claude mcp add Sanity -t http https://mcp.sanity.io --scope user`
+  - Codex: `codex mcp add Sanity --url https://mcp.sanity.io`
+  - npx: `npx skills add sanity-io/agent-toolkit`
 
 ### Skill Managers & Directories
 
