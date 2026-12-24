@@ -4170,5 +4170,44 @@
       "github": "https://github.com/amd/skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/microsoft/Dataverse-skills": {
+    "summary": "Microsoft's plugin of Agent Skills for Microsoft Dataverse and linked Dynamics 365 Finance and Operations environments. The skills teach coding agents to drive the Dataverse MCP server, the Dataverse CLI, the Python SDK and the PAC CLI. They cover connection setup, querying records, bulk data import, table and relationship design, solution lifecycle, security roles and environment administration. Finance and Operations skills handle the X++ build and deployment cycle and approved read-only SQL access.",
+    "pricing": "Free and open source; needs a Dataverse environment, available with Power Platform plans or the free Power Apps Developer Plan.",
+    "requirements": "A Microsoft Dataverse environment and an agent that supports Agent Skills.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "Natural-language Dataverse queries",
+      "Data model authoring",
+      "Solution lifecycle management",
+      "Security role management",
+      "Finance and Operations X++ workflow"
+    ],
+    "useCases": [
+      "Answering CRM questions from live data",
+      "Importing CSV data across related tables",
+      "Promoting a solution between environments"
+    ],
+    "gettingStarted": [
+      "Install the skills with the skills CLI or as a plugin in Claude Code or Codex.",
+      "Run the connect skill once to install the tools and sign in to your environment.",
+      "Ask a question about your Dataverse data."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Most skills act on a live environment, so admin and data changes need care."
+    ],
+    "links": {
+      "website": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro",
+      "github": "https://github.com/microsoft/Dataverse-skills"
+    },
+    "checked": "2026-12-24"
   }
 }

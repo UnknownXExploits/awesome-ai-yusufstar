@@ -875,6 +875,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add forcedotcom/sf-skills`
 - [AMD Skills](https://github.com/amd/skills) - AMD's Agent Skills for running and optimizing AI on its hardware, from local AI on Ryzen AI to ROCm debugging, Quark quantization, kernel profiling and LLM serving on Instinct GPUs. `OSS`
   - npx: `npx skills add amd/skills`
+- [Dataverse Skills](https://github.com/microsoft/Dataverse-skills) - Microsoft's Agent Skills for building, querying and managing Dataverse and Dynamics 365 Finance and Operations environments through the Dataverse MCP server and CLIs. `OSS`
+  - npx: `npx skills add microsoft/Dataverse-skills -s "*"`
+  - Claude Code: `/plugin install dataverse@claude-plugins-official`
+  - Codex: `codex plugin add dataverse@openai-curated`
 
 ### Skill Managers & Directories
 

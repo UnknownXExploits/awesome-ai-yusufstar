@@ -2792,6 +2792,25 @@
         }
       ]
     },
+    "https://github.com/microsoft/Dataverse-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add microsoft/Dataverse-skills -s \"*\"",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install dataverse@claude-plugins-official",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin add dataverse@openai-curated",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
