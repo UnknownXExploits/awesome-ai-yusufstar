@@ -879,6 +879,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add microsoft/Dataverse-skills -s "*"`
   - Claude Code: `/plugin install dataverse@claude-plugins-official`
   - Codex: `codex plugin add dataverse@openai-curated`
+- [Redis Agent Skills](https://github.com/redis/agent-skills) - Redis's Agent Skills for data structures, connections, search and vector similarity, semantic caching, clustering and security, plus Redis Iris agent memory and routing. `OSS`
+  - npx: `npx skills add redis/agent-skills`
+  - Claude Code: `/plugin install redis-development@claude-plugins-official`
 
 ### Skill Managers & Directories
 

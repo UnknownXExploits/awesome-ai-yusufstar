@@ -2811,6 +2811,20 @@
         }
       ]
     },
+    "https://github.com/redis/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add redis/agent-skills",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install redis-development@claude-plugins-official",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

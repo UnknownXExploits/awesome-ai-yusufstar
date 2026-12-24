@@ -4209,5 +4209,42 @@
       "github": "https://github.com/microsoft/Dataverse-skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/redis/agent-skills": {
+    "summary": "Redis's official collection of Agent Skills for coding agents working with Redis. Core skills cover data structures and key naming, connection pooling and pipelining, the query engine with vector and hybrid search, LangCache semantic caching, clustering, security and observability. A set of Redis Iris skills adds agent memory, playbooks, a context gateway for MCP servers, intent routing and tracing. The plugin also carries the hosted Redis docs MCP server.",
+    "pricing": "Free and open source; Redis Iris and Redis Cloud features are paid services.",
+    "requirements": "An agent that supports Agent Skills.",
+    "maker": "Redis",
+    "license": "MIT",
+    "highlights": [
+      "Redis data modeling",
+      "Vector and hybrid search",
+      "Semantic caching for LLM responses",
+      "Cluster-safe key design",
+      "Redis Iris agent skills"
+    ],
+    "useCases": [
+      "Designing keys and TTLs for a cache",
+      "Building a RAG index on Redis",
+      "Adding long-term memory to an agent"
+    ],
+    "gettingStarted": [
+      "Install the skills with the skills CLI or the plugin from the official Claude Code marketplace.",
+      "Open a project that uses Redis.",
+      "Ask the agent to review or design its Redis usage."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "The Iris skills depend on Redis's hosted products."
+    ],
+    "links": {
+      "website": "https://redis.io",
+      "github": "https://github.com/redis/agent-skills"
+    },
+    "checked": "2026-12-24"
   }
 }
