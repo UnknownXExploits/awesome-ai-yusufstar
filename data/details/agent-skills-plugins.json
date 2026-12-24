@@ -4094,5 +4094,44 @@
       "github": "https://github.com/astronomer/agents"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/forcedotcom/sf-skills": {
+    "summary": "Salesforce's official library of Agent Skills, plugins and sample apps for building on the Salesforce Platform with coding agents. The skills cover Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components, UI bundles, objects and fields, and permission sets. The Salesforce Development plugin packages the skills with agents, hooks, commands and MCP servers for Claude Code and Codex. The library is optimized for Agentforce Vibes, where the skills are installed and updated automatically.",
+    "pricing": "Free and open source; building and deploying needs a Salesforce org.",
+    "requirements": "An agent that supports Agent Skills, Node.js for the skills CLI, and access to a Salesforce org for deployment.",
+    "maker": "Salesforce",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Agentforce agent development",
+      "Apex, Flow and SOQL skills",
+      "Lightning Web Components",
+      "Salesforce Development plugin",
+      "Sample apps"
+    ],
+    "useCases": [
+      "Generating Apex classes and tests",
+      "Building a Lightning app from a description",
+      "Authoring and deploying an Agentforce agent"
+    ],
+    "gettingStarted": [
+      "Install the standalone skills with the skills CLI, or follow Salesforce's guide to install the Salesforce Development plugin.",
+      "Connect the Salesforce CLI to a scratch org or sandbox.",
+      "Ask the agent to build and deploy a small app."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Agentforce Vibes"
+    ],
+    "limitations": [
+      "The repository warns that skills and plugins may be renamed, restructured or removed between releases."
+    ],
+    "links": {
+      "website": "https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html",
+      "github": "https://github.com/forcedotcom/sf-skills"
+    },
+    "checked": "2026-12-24"
   }
 }

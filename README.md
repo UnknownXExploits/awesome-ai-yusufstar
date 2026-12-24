@@ -871,6 +871,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add astronomer/agents --skill '*'`
   - Claude Code: `claude plugin marketplace add astronomer/agents`
   - uvx: `uvx astro-airflow-mcp --transport stdio`
+- [Salesforce Skills](https://github.com/forcedotcom/sf-skills) - Salesforce's skills and plugins for building on the platform with agents, covering Agentforce, Apex, Flow, SOQL, Lightning Web Components, objects and permission sets. `OSS`
+  - npx: `npx skills add forcedotcom/sf-skills`
 
 ### Skill Managers & Directories
 
