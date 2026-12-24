@@ -7556,5 +7556,45 @@
       "docs": "https://github.com/WordPress/mcp-adapter/blob/trunk/docs/getting-started/README.md"
     },
     "checked": "2026-12-21"
+  },
+  "https://github.com/modelcontextprotocol/ext-apps": {
+    "summary": "MCP Apps is the official extension to the Model Context Protocol for delivering interactive user interfaces from MCP servers. A tool can return a UI, such as a chart, form, design canvas or video player, that renders inline in the conversation of any compliant host. The repository holds the specification, the TypeScript SDK published on npm, examples and documentation. It also ships four Agent Skills that scaffold a new MCP App, add UI to an existing server, migrate an OpenAI App and turn a web app into a hybrid app.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js for the SDK; a host that supports MCP Apps to display them.",
+    "maker": "Model Context Protocol project",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Official MCP extension",
+      "TypeScript SDK",
+      "Inline interactive UIs",
+      "Agent Skills for scaffolding",
+      "Migration from OpenAI Apps SDK"
+    ],
+    "useCases": [
+      "Adding a chart view to an analytics MCP server",
+      "Porting an OpenAI App to MCP Apps",
+      "Building a form-driven tool"
+    ],
+    "gettingStarted": [
+      "Install the skills plugin in Claude Code, or read the quickstart.",
+      "Ask the agent to create an MCP App or add UI to your server.",
+      "Test the app in a host that supports MCP Apps."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "VS Code",
+      "Goose",
+      "Postman"
+    ],
+    "limitations": [
+      "Host support varies; check the client matrix before relying on it."
+    ],
+    "links": {
+      "website": "https://apps.extensions.modelcontextprotocol.io/api/",
+      "github": "https://github.com/modelcontextprotocol/ext-apps",
+      "docs": "https://apps.extensions.modelcontextprotocol.io/api/documents/quickstart.html"
+    },
+    "checked": "2026-12-24"
   }
 }

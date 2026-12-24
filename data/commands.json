@@ -2023,6 +2023,20 @@
         }
       ]
     },
+    "https://github.com/modelcontextprotocol/ext-apps": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add modelcontextprotocol/ext-apps",
+          "approved": "2026-12-24"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install mcp-apps@modelcontextprotocol-ext-apps",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/anthropics/skills": {
       "commands": [
         {

@@ -699,6 +699,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install mcp-contextforge-gateway`
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin that runs MCP servers in isolated containers behind a single gateway. `OSS`
   - Docker: `docker mcp gateway run`
+- [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) - Official MCP extension, SDK and Agent Skills for building interactive UIs such as charts, forms and dashboards that render inline in Claude, ChatGPT, VS Code and other hosts. `OSS`
+  - Claude Code: `/plugin marketplace add modelcontextprotocol/ext-apps`
+  - Claude Code: `/plugin install mcp-apps@modelcontextprotocol-ext-apps`
 
 **[⬆ back to top](#-contents)**
 
