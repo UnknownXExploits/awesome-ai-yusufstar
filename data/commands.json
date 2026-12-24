@@ -2783,6 +2783,15 @@
         }
       ]
     },
+    "https://github.com/amd/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add amd/skills",
+          "approved": "2026-12-24"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

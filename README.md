@@ -873,6 +873,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - uvx: `uvx astro-airflow-mcp --transport stdio`
 - [Salesforce Skills](https://github.com/forcedotcom/sf-skills) - Salesforce's skills and plugins for building on the platform with agents, covering Agentforce, Apex, Flow, SOQL, Lightning Web Components, objects and permission sets. `OSS`
   - npx: `npx skills add forcedotcom/sf-skills`
+- [AMD Skills](https://github.com/amd/skills) - AMD's Agent Skills for running and optimizing AI on its hardware, from local AI on Ryzen AI to ROCm debugging, Quark quantization, kernel profiling and LLM serving on Instinct GPUs. `OSS`
+  - npx: `npx skills add amd/skills`
 
 ### Skill Managers & Directories
 

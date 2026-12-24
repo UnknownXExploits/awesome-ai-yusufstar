@@ -4133,5 +4133,42 @@
       "github": "https://github.com/forcedotcom/sf-skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/amd/skills": {
+    "summary": "AMD's catalog of Agent Skills for working with AMD hardware and software. It is organized into client-native skills for Ryzen AI, cross-stack skills and data-center skills. The skills cover routing image, speech and audio work to a local AI server, diagnosing ROCm, HIP and PyTorch problems, porting CUDA projects to ROCm, quantizing models with AMD Quark, profiling GPU kernels with rocprof tools, and serving LLMs on Instinct GPUs and EPYC CPUs. Most skills are maintained by AMD product teams in their own repositories and collected here.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports Agent Skills and Node.js for the skills CLI; most skills need AMD hardware.",
+    "maker": "AMD",
+    "license": "MIT",
+    "highlights": [
+      "ROCm troubleshooting",
+      "CUDA to ROCm porting",
+      "Quark quantization",
+      "GPU kernel profiling",
+      "LLM serving on Instinct and EPYC"
+    ],
+    "useCases": [
+      "Fixing a broken ROCm and PyTorch setup",
+      "Adding a ROCm backend to a CUDA project",
+      "Deploying an LLM on Instinct GPUs"
+    ],
+    "gettingStarted": [
+      "Install the catalog with the skills CLI and pick the skills you need.",
+      "Name the AMD hardware you are working on in the prompt.",
+      "Ask the agent to diagnose or optimize a workload."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The catalog is built in the open and changes often; some skills are in tech preview."
+    ],
+    "links": {
+      "github": "https://github.com/amd/skills"
+    },
+    "checked": "2026-12-24"
   }
 }
