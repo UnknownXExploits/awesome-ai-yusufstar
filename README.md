@@ -453,6 +453,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add -s local -t stdio laravel-boost php artisan boost:mcp`
   - Codex: `codex mcp add laravel-boost -- php "artisan" "boost:mcp"`
 - [WordPress MCP Adapter](https://github.com/WordPress/mcp-adapter) - The official WordPress package that exposes a site's registered abilities to AI agents as MCP tools, resources and prompts. `OSS`
+- [Snyk Studio MCP](https://github.com/snyk/studio-mcp) - Snyk's local server, part of the Snyk CLI, that lets agents run code, dependency, IaC, container, secret and SBOM scans and check package health. `Freemium`
 
 ### Databases & Data
 

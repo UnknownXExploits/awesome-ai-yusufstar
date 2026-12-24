@@ -7596,5 +7596,47 @@
       "docs": "https://apps.extensions.modelcontextprotocol.io/api/documents/quickstart.html"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/snyk/studio-mcp": {
+    "summary": "Snyk's MCP server ships as part of the Snyk CLI and is started with the snyk mcp command. It lets agents trigger Snyk Code, Open Source, IaC, container, SBOM and secret scans, create an AI bill of materials and check the health of a package before adding it. Snyk Studio's installer can also add hooks that scan code changes in the background for Claude Code and other assistants. Quickstart guides cover Claude Code, Cursor, Codex, GitHub Copilot and many other clients.",
+    "pricing": "The server code is open source; Snyk has a free plan and paid plans.",
+    "requirements": "The Snyk CLI and a Snyk account with the products you want to scan with enabled.",
+    "maker": "Snyk",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Code and dependency scans",
+      "IaC, container and secret scans",
+      "Package health checks",
+      "AI bill of materials",
+      "Background scan hooks"
+    ],
+    "useCases": [
+      "Scanning generated code before committing",
+      "Checking a new dependency for known issues",
+      "Fixing reported vulnerabilities with the agent"
+    ],
+    "gettingStarted": [
+      "Install the Snyk CLI and sign in.",
+      "Follow Snyk's quickstart guide for your coding assistant.",
+      "Ask the agent to scan the repository and summarize the findings."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot",
+      "Kiro"
+    ],
+    "limitations": [
+      "Dependency scans may run build tools such as Gradle or Maven on your machine.",
+      "The repository is closed to public contributions."
+    ],
+    "links": {
+      "website": "https://snyk.io",
+      "github": "https://github.com/snyk/studio-mcp",
+      "docs": "https://docs.snyk.io/integrations/snyk-studio-agentic-integrations/quickstart-guides-for-snyk-studio",
+      "pricing": "https://snyk.io/plans/"
+    },
+    "checked": "2026-12-24"
   }
 }
