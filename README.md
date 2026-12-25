@@ -140,6 +140,7 @@ General-purpose AI assistants, agent workspaces that turn a goal into finished w
 - [Mistral Vibe](https://chat.mistral.ai) - Mistral AI's assistant (formerly Le Chat) for chat, research and coding, from a European provider. `Freemium`
 - [DeepSeek](https://chat.deepseek.com) - Chat interface for DeepSeek's open-weight models, including a reasoning mode. `Free`
 - [Meta AI](https://www.meta.ai) - Meta's assistant available on the web and inside WhatsApp, Instagram and Messenger. `Free`
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools and reasoning supported, models trained by Seb AI Inc. `Freemium`
 
 ### AI Agents & Workspaces
 
